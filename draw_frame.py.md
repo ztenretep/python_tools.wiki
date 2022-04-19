@@ -1,6 +1,6 @@
 ### Task
 
-<p align="justify">The task of the script is to print a frame on the screen in which aligned text is located. This is optionally possible in colour.</p>
+<p align="justify">The task of the script is to print a frame on the screen in which aligned multi-line text is located. This is optionally possible in colour.</p>
 
 ### Realisation
 
